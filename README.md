@@ -13,7 +13,7 @@
 
 <br>
 
-[**⬇️ СКАЧАТЬ ГОТОВЫЙ КОМПЛЕКТ**](https://github.com/UterGrooll/KC868-A16-ModbusTCP/releases/latest) · [**📖 НАЧАТЬ УСТАНОВКУ**](#-установка-за-несколько-шагов) · [**🖼️ СКРИНШОТЫ**](#️-веб-панель)
+[**⬇️ СКАЧАТЬ ГОТОВЫЙ КОМПЛЕКТ**](https://github.com/UterGrooll/KC868-A16-ModbusTCP/releases/latest) · [**📖 НАЧАТЬ УСТАНОВКУ**](#-установка-за-несколько-шагов) · [**🖼️ СКРИНШОТЫ**](#️-веб-панель) · [**🧩 КОРПУС ДЛЯ ПЕЧАТИ**](https://www.printables.com/model/1129540-kincony-k868-a16-case)
 
 <br>
 
@@ -69,6 +69,12 @@
 | Выбор подключения | Обновление по сети |
 |---|---|
 | ![Настройка подключения](docs/images/04-network.png) | ![Окно OTA-обновления](docs/images/05-ota.png) |
+
+---
+
+## 🧩 Корпус для 3D‑печати
+
+Готовый вариант корпуса можно скачать на Printables: [**KinCony K868‑A16 Case**](https://www.printables.com/model/1129540-kincony-k868-a16-case).
 
 ---
 
